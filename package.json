@@ -1,0 +1,30 @@
+{
+  "name": "backpack-btc-trader",
+  "version": "1.0.0",
+  "description": "Backpack Exchange BTC现货自动交易脚本",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "grid": "node start-grid-trading.js",
+    "dev": "node --watch src/index.js",
+    "demo": "node demo-public.js",
+    "config": "node start-grid-trading.js --config",
+    "example": "node start-grid-trading.js --example"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "tweetnacl": "^1.0.3",
+    "ws": "^8.14.0"
+  },
+  "keywords": [
+    "backpack",
+    "crypto",
+    "trading",
+    "btc",
+    "spot"
+  ],
+  "author": "",
+  "license": "MIT"
+}
